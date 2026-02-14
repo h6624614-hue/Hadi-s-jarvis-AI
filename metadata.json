@@ -1,0 +1,7 @@
+{
+  "name": "Copy of JARVIS Interface",
+  "description": "An advanced, futuristic AI personal assistant interface designed for Boss Hadi, featuring technical expertise and a minimal high-tech aesthetic.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
